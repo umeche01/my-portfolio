@@ -1,1 +1,1 @@
-
+I started learning DevOps with a course on Linux (ubuntu). In the last few months, I have gained skills in Linux administration, bash scripting, version control (Git), some python, and also networking. Over the next six months, I will deepen my cloud skills and specialize in GCP or Azure (or both, who knows!).
