@@ -1,2 +1,2 @@
 # my-portfolio
-TS Academy Git clas
+TS Academy Git class
